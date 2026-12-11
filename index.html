@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Numa</title>
+    <link 
+      rel="shortcut icon"
+      href="imgWeb/logoNuevo.jpeg"
+      type="image/x-icon"/>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--encabezado-->
+    <header class="header" id="presentacion">
+      <div class="header-logo"></div>
+      <div class="header-titulo">numa</div>
+      <div class="header-iconos">
+        <i class="fa-regular fa-heart"></i>
+        <i class="fa-solid fa-light fa-bag-shopping"></i>
+      </div>
+    </header>
+ 
+    <!--menu de nagegacion-->
+
+    <nav class="nav">
+      <ul>
+        <li>
+          <a href="#presentacion"
+            ><i class="fa-solid fa-home"></i><span>presentacion</span></a
+          >
+        </li>
+        <li>
+          <a href="#similares"
+            ><i class="fa-solid fa-store"></i><span> similares</span></a
+          >
+        </li>
+        <li>
+          <a href="#precio"
+            ><i class="fa-solid fa-money-bill-1"></i><span> precios</span></a
+          >
+        </li>
+        <li>
+          <a href="#coleccion"
+            ><i class="fa-solid fa-shopping-bag"></i> <span>coleccion</span></a
+          >
+        </li>
+        <li>
+          <a href="#registro"
+            ><i class="fa-solid fa-user"></i> <span>registro</span></a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <!--lo principal de la pagina-->
+
+    <main class="main">
+      <div class="presentacion">
+        <!--eslogan-->
+        <h3 class="presentacion-eslogan">
+          tu estilo, tu espacio, <span>tu escencia</span>
+        </h3>
+
+        <!--cartas de presentacion-->
+        <div class="presentacion-card">
+          <div class="encabezado-card"></div>
+          <div class="cuerpo-card">
+            <h4 class="card-titulo">estilos</h4>
+            <ol>
+              <li>minimalimo</li>
+              <li>naturaleza</li>
+              <li>maximalismo</li>
+            </ol>
+          </div>
+          <div class="pie-card"></div>
+        </div>
+        <div class="presentacion-card">
+          <div class="encabezado-card"></div>
+          <div class="cuerpo-card dos">
+            <h4 class="card-titulo">tipos que manejamos</h4>
+            <ul>
+              <li>cocina</li>
+              <ol>
+                <li>mesa</li>
+                <li>silla</li>
+              </ol>
+              <li>habitacion</li>
+              <ol>
+                <li>armario</li>
+                <li>escritorio</li>
+                <li>camas</li>
+              </ol>
+            </ul>
+          </div>
+          <div class="pie-card"></div>
+        </div>
+      </div>
+
+      <!--similares o links a otras paginas como tu quieras decirle-->
+      <div id="similares" class="muro"></div>
+      <div class="similares-main">
+        <div class="similares">
+          <h3 class="similares-titulo">otras opciones</h3>
+        </div>
+        <div class="similares-item">
+          <div class="similares-item-link">
+            <a href="https://arlequinmuebles.com/" target="_blank"
+              >arlequinmuebles</a
+            >
+            <a href="https://www.dvalencia.mx/" target="_blank">dvalencia</a>
+            <a
+              href="https://www.gaiadesign.com.mx/?srsltid=AU7gw4Uu62HSDe6it_19KHNQDreRNQF1Iwi9LUEUAuYcYK_xW_Dfod4W"
+              target="_blank"
+              >gaiadesign</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!--tabla de precios-->
+      <div id="precio" class="muro"></div>
+      <div class="listado-de-precios-titulo">
+        <h3 class="listado-de-precios">listado de precios</h3>
+      </div>
+
+      <div class="table-main">
+        <table class="table">
+          <tr>
+            <th>muebles</th>
+            <th>precio</th>
+            <th>envio</th>
+          </tr>
+
+          <tr class="tr-background background-hover">
+            <td>silla</td>
+            <td><sup>$</sup>15,000 MXN</td>
+            <td>gratis</td>
+          </tr>
+
+          <tr class="tr-background-opacity background-hover">
+            <td>sillon</td>
+            <td><sup>$</sup>12,000 MXN</td>
+
+            <td>gratis</td>
+          </tr>
+
+          <tr class="tr-background background-hover">
+            <td>armario</td>
+            <td><sup>$</sup>5,000 MXN</td>
+            <td>gratis</td>
+          </tr>
+
+          <tr class="tr-background-opacity background-hover">
+            <td>estante</td>
+            <td><sup>$</sup>1,000 MXN</td>
+            <td>gratis</td>
+          </tr>
+
+          <tr class="tr-background background-hover">
+            <td>escritorio</td>
+            <td><sup>$</sup>1,000,000 MXN</td>
+            <td>gratis</td>
+          </tr>
+
+          <tr class="tr-background-opacity background-hover">
+            <td>puerta</td>
+            <td><sup>$</sup>150 MXN</td>
+            <td>gratis</td>
+          </tr>
+
+          <tr class="tr-background background-hover">
+            <td>vitrina</td>
+            <td><sup>$</sup>15,000 MXN</td>
+            <td>gratis</td>
+          </tr>
+        </table>
+      </div>
+
+      <!--cartas de precios y muebles y eso-->
+      <div class="otroMuro"></div>
+      <div id="coleccion" class="muro"></div>
+      <div class="coleccion-titulo">
+        <h2 class="titulo-coleccion">Nuestra coleccion</h2>
+      </div>
+
+      <div class="card-main">
+        <div class="card">
+          <div class="card-img img-card-uno">
+            <span class="destacado">destacado</span>
+          </div>
+          <div class="card-cuerpo">
+            <p class="card-descripcion">armario chido</p>
+            <div class="card-precio">
+              <p class="card-precio-texto">
+                <sup class="card-sup">$</sup>
+                2,500MXN
+              </p>
+            </div>
+          </div>
+          <button>agregar al carrito</button>
+        </div>
+        <div class="card">
+          <div class="card-img img-card-dos">
+            <span class="destacado">destacado</span>
+          </div>
+          <div class="card-cuerpo">
+            <p class="card-descripcion">cajon chevere</p>
+            <div class="card-precio">
+              <p class="card-precio-texto">
+                <sup class="card-sup">$</sup>
+                2,500MXN
+              </p>
+            </div>
+          </div>
+          <button>agregar al carrito</button>
+        </div>
+        <div class="card">
+          <div class="card-img img-card-tres">
+            <span class="destacado">destacado</span>
+          </div>
+          <div class="card-cuerpo">
+            <p class="card-descripcion">pequeño armario</p>
+            <div class="card-precio">
+              <p class="card-precio-texto">
+                <sup class="card-sup">$</sup>
+                2,500MXN
+              </p>
+            </div>
+          </div>
+          <button>agregar al carrito</button>
+        </div>
+        <div class="card">
+          <div class="card-img img-card-cuatro">
+            <span class="destacado">destacado</span>
+          </div>
+          <div class="card-cuerpo">
+            <p class="card-descripcion">mesa</p>
+            <div class="card-precio">
+              <p class="card-precio-texto">
+                <sup class="card-sup">$</sup>
+                2,500MXN
+              </p>
+            </div>
+          </div>
+          <button>agregar al carrito</button>
+        </div>
+        <div class="card">
+          <div class="card-img img-card-cinco">
+            <span class="destacado">destacado</span>
+          </div>
+          <div class="card-cuerpo">
+                <p class="card-descripcion">silla</p>
+            <div class="card-precio">
+              <p class="card-precio-texto">
+                <sup class="card-sup">$</sup>
+                2,500MXN
+              </p>
+            </div>
+          </div>
+          <button>agregar al carrito</button>
+        </div>
+      </div>
+
+      <!--formulario grid y eslogan dos ese de tu espacio habla de ti-->
+      <div id="registro" class="muro"></div>
+      <div class="form-main">
+        <div class="form-eslogan">
+          <h3>tu espacio <span>habla de ti</span>.</h3>
+        </div>
+        <form action="pedidos.php" class="form" method="POST">
+          <div class="form-encabezado">
+            <h3>registro</h3>
+            <h5>rellena el formulario</h5>
+            <div class="form-grid">
+              <input
+                type="text"
+                name="nombre"
+                id="nombre"
+                placeholder="nombre"
+              />
+              <input
+                type="text"
+                name="apellido"
+                id="apellido"
+                placeholder="apellido"
+              />
+            </div>
+          </div>
+          <div class="form-cuerpo">
+            <div class="form-inputs">
+              <label for="email">email</label>
+              <input type="email" name="email" id="email" placeholder="email" />
+            </div>
+            <div class="form-select">
+              <label for="pedido-select">selecciona un mueble</label>
+              <select name="pedido-select" id="pedido-select">
+                <option value="1">Silla</option>
+                <option value="2">Sillón</option>
+                <option value="3">Armario</option>
+                <option value="4">Estante</option>
+                <option value="5">Vitrina</option>
+                <option value="6">Puerta</option>
+              </select>
+            </div>
+            <button class="form-submit">enviar informacion</button>
+          </div>
+        </form>
+      </div>
+    </main>
+    <footer>copyright@2026</footer>
+  </body>
+</html>

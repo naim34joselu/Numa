@@ -1,0 +1,742 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+} 
+html::selection {
+  background-color: var(--miel);
+  color: var(--chocolate);
+}
+html::-webkit-scrollbar {
+  background-color: var(--beige-rosado);
+  width: 4px;
+}
+html::-webkit-scrollbar-thumb {
+  background-color: var(--titulos-cafe);
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+/*paleta de colores*/
+:root {
+  --fondos--naranja: #a6533c;
+  --navegacion: #3b2923;
+  --titulos--dorados: #fff5e8;
+  --titulos-cafe: #3b2923;
+  --subtilos-cafe: #a6533c;
+  --similares-link: #e8d3b9;
+  --canela: #c88755;
+  --cafe-tostado: #704c3e;
+  --beige-rosado: #f2e5d8;
+  --miel: #d9a66f;
+  --chocolate: #57372d;
+}
+body {
+  background-color: var(--beige-rosado);
+  overflow-x: hidden;
+}
+.header {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 4rem;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bolder;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  background-color: var(--titulos--dorados);
+  color: var(--titulos-cafe);
+}
+.header-iconos {
+  font-size: 1.5rem;
+}
+.header-logo {
+  width: 100px;
+  height: 100px;
+  background-image: url(/imgWeb/logoAhoraSi.jpeg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.nav {
+  width: 100%;
+  height: 50px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--navegacion);
+  position: sticky;
+  top: 0;
+  z-index: 4;
+}
+.nav ul li a {
+  color: var(--titulos--dorados);
+  text-decoration: none;
+  text-transform: uppercase;
+  position: relative;
+}
+.nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 3px;
+  background-color: var(--miel);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s;
+}
+.nav ul li a:hover::after {
+  transform: scale(1);
+  transform-origin: left;
+}
+.nav ul li {
+  display: inline-block;
+  padding: 10px;
+}
+.nav i {
+  display: none;
+}
+
+
+
+
+
+
+
+
+/*inicio*/
+.presentacion {
+  margin-top: 50px;
+  width: 100%;
+  height: 400px;
+  display: grid;
+  grid-template-columns: repeat(3, 300px);
+  justify-content: space-evenly;
+  padding: 15px;
+  gap: 15px;
+}
+.presentacion-eslogan {
+  font-size: 3rem;
+  font-family: "Times New Roman", Times, serif;
+  text-transform: capitalize;
+  color: var(--chocolate);
+}
+.presentacion-eslogan span {
+  color: var(--subtilos-cafe);
+  font-family: "Times New Roman", Times, serif;
+}
+
+.presentacion-card {
+  background-color: var(--titulos--dorados);
+  height: 250px;
+  border-radius: 10px;
+}
+.encabezado-card {
+  width: 100%;
+  height: 10px;
+  background-color: var(--canela);
+  border-radius: 10px 10px 0px 0px;
+}
+.card-titulo {
+  font-size: 1.4rem;
+  font-weight: bolder;
+  text-transform: uppercase;
+  color: var(--titulos-cafe);
+}
+.cuerpo-card {
+  padding: 0px 40px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--cafe-tostado);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*otras opciones*/
+
+.similares {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+  background-color: var(--titulos--dorados);
+}
+.similares-titulo {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  text-transform: capitalize;
+  color: var(--titulos-cafe);
+  font-family: "Times New Roman", Times, serif;
+}
+.similares-item {
+  width: 100%;
+  height: 70px;
+  background-color: var(--similares-link);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.similares-item a {
+  padding: 10px;
+  height: 100%;
+  text-decoration: none;
+  font-weight: 900;
+  background-color: var(--fondos--naranja);
+  color: var(--titulos--dorados);
+  position: relative;
+  border-radius: 10px;
+}
+.similares-item a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  background-color: var(--chocolate);
+  transform-origin: center;
+  transform: scaleX(0);
+  transition: transform 0.4s;
+}
+.similares-item a:hover::after {
+  transform: scaleX(0.8);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*tabla*/
+.listado-de-precios-titulo {
+  margin-top: 40px;
+  width: 100%;
+  height: 100px;
+  background-color: var(--titulos--dorados);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.listado-de-precios {
+  font-size: 2rem;
+  color: var(--titulos-cafe);
+  text-transform: capitalize;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.table-main {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.table-main table {
+  margin-top: 90px;
+  width: 750px;
+  text-align: center;
+}
+.table-main tr th {
+  font-weight: 700;
+  text-transform: capitalize;
+  font-size: 1.2rem;
+  padding: 10px;
+  background-color: var(--fondos--naranja);
+  color: var(--titulos--dorados);
+}
+.table-main tr td {
+  padding: 5px;
+  background-color: var(--titulos--dorados);
+  color: var(--cafe-tostado);
+  font-weight: bolder;
+  text-transform: capitalize;
+}
+.table-main .tr-background-opacity td {
+  background-color: var(--beige-rosado);
+}
+.table-main .background-hover:hover td {
+  opacity: 0.89;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*cartas de muebles*/
+.coleccion-titulo {
+  width: 100%;
+  height: 100px;
+  background-color: var(--titulos--dorados);
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+.titulo-coleccion {
+  font-size: 2rem;
+  color: var(--titulos-cafe);
+  font-family: "Times New Roman", Times, serif;
+}
+.card-main {
+  margin-top: 40px;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  width: 200px;
+  height: 400px;
+  background-color: var(--titulos--dorados);
+}
+.card-precio {
+  font-weight: 700;
+  text-align: center;
+}
+.card-img {
+  width: 100%;
+  height: 70%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.img-card-uno{
+  background-image: url(img/armario.jpg);
+
+}.img-card-dos{
+  background-image: url(img/cajon.jpg);
+
+}.img-card-tres{
+  background-image: url(img/cajon2.jpg);
+
+}.img-card-cuatro{
+  background-image: url(img/mesa.jpg);
+
+}.img-card-cinco{
+  background-image: url(img/silla.jpg);
+}
+.card-descripcion {
+  padding: 20px;
+  font-weight: 600;
+}
+.destacado {
+  position: absolute;
+  left: 2px;
+  top: 3px;
+  color: var(--titulos-cafe);
+  padding: 3px;
+  font-size: 10px;
+  background-color: #fff;
+  font-weight: 700;
+}
+.card button {
+  margin-top: 10px;
+  padding: 5px;
+  background-color: var(--navegacion);
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+.card button:active {
+  opacity: 0.89;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*formulario y eslogan chevere */
+
+.form-main {
+  margin-top: 20px;
+  width: 100%;
+  height: 500px;
+  display: grid;
+  grid-template-columns: repeat(2, 350px);
+  justify-content: center;
+  gap: 100px;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 1, 20px;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+}
+.form {
+  background-color: var(--titulos--dorados);
+  padding: 30px;
+}
+.form-cuerpo {
+  height: 350px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.form-inputs,
+.form-select {
+  display: flex;
+  flex-direction: column;
+}
+.form-cuerpo label {
+  text-transform: capitalize;
+  color: var(--titulos-cafe);
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+.form-cuerpo input,
+select,
+button {
+  padding: 10px;
+  color: var(--titulos-cafe);
+  background-color: var(--beige-rosado);
+  border: none;
+  appearance: none;
+  font-weight: 700;
+}
+.form-cuerpo select option {
+  background-color: var(--titulos--dorados);
+  border: none;
+}
+.form-cuerpo select,
+option:focus {
+  outline: none;
+  border: none;
+}
+.form-grid input {
+  padding: 10px;
+  color: var(--titulos-cafe);
+  background-color: var(--beige-rosado);
+  border: none;
+  font-weight: 700;
+}
+.form-encabezado h3,
+h5 {
+  font-size: 20px;
+  text-transform: capitalize;
+  color: var(--titulos-cafe);
+  font-family: "Times New Roman", Times, serif;
+}
+.form-encabezado h5 {
+  font-size: 10px;
+  margin-bottom: 10px;
+  text-transform: lowercase;
+}
+/*eslogan*/
+.form-eslogan {
+  text-transform: capitalize;
+  font-size: 5rem;
+  color: var(--titulos-cafe);
+  display: flex;
+  align-items: center;
+}
+.form-eslogan h3 {
+  font-family: "Times New Roman", Times, serif;
+}
+.form-cuerpo button {
+  text-transform: uppercase;
+  color: var(--titulos-cafe);
+}
+.form-main input:focus {
+  outline: none;
+}
+.form-grid input::placeholder {
+  color: var(--titulos-cafe);
+  font-weight: 700;
+}
+.form-eslogan h3 span {
+  color: var(--subtilos-cafe);
+  font-family: "Times New Roman", Times, serif;
+}
+.muro {
+  width: 100%;
+  height: 3px;
+}
+.muro:nth-child(3) {
+  margin-top: 20px;
+}
+.otroMuro {
+  width: 100%;
+  height: 3px;
+}
+
+footer {
+  width: 100%;
+  height: 400px;
+  background-color: var(--titulos--dorados);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 800px) {
+  .form {
+    width: 500px;
+  }
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 1000px) {
+  .presentacion-eslogan {
+    display: none;
+  }
+  .presentacion {
+    grid-template-columns: repeat(2, 300px);
+  }
+  .nav ul li span {
+    display: none;
+  }
+  .nav ul li i {
+    display: flex;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .card-main {
+    height: 200px;
+  }
+  .card-descripcion {
+    display: none;
+  }
+  .card-precio {
+    font-size: 8px;
+  }
+  .destacado {
+    display: none;
+  }
+  .card {
+    width: 100px;
+    height: 190px;
+  }
+  .card button {
+    font-size: 9px;
+  }
+}
+@media screen and (max-width: 800px) {
+  .presentacion {
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+  }
+  .presentacion-card {
+    width: 100%;
+    height: 100px;
+  }
+  .presentacion-card:nth-child(3) {
+    height: 200px;
+  }
+  .card-titulo {
+    font-size: 0.9rem;
+    text-align: start;
+    width: 100px;
+    margin-bottom: 10px;
+  }
+  .cuerpo-card {
+    font-size: 0.9rem;
+  }
+
+  .form-main {
+    margin-top: 100px;
+    margin-bottom: 90px;
+    justify-content: center;
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 1200px) {
+  .form-eslogan {
+    display: none;
+  }
+
+  .form-main {
+    display: flex;
+    margin-top: 100px;
+    margin-bottom: 90px;
+    justify-content: center;
+  }
+  .form-cuerpo {
+    justify-content: space-around;
+  }
+  .form-main form {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 400px) {
+  .coleccion-titulo {
+    display: none;
+  }
+}
+@media screen and (min-width: 800px) {
+  .form {
+    width: 500px;
+  }
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 800px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 550px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 100px);
+  }
+}
+@media screen and (max-width: 450px) {
+  .form-main {
+    margin-top: 250px;
+  }
+}
+@media screen and (max-width: 650px) {
+  .form-main {
+    margin-top: 250px;
+  }
+}
+@media screen and (min-width: 900px) {
+  footer {
+    margin-top: 300px;
+  }
+}
+@media screen and (max-width: 390px){
+    .form-main{
+        margin-top: 200px;
+    }
+    .form-grid input::placeholder{
+        font-size: 5px;
+    }
+    .form-grid input, .form-cuerpo input{
+        font-size: 6px;
+    }
+}
+@media screen and (max-width: 450px)
+    {
+        .card-main{
+            justify-content: start;
+        }
+        .card{
+            width: 70px;
+        }
+        .nav{
+            height: 20px;
+            font-size: 10px;
+        }
+    }
+@media screen and (max-width: 280px){
+    .card{
+        width: 50px;
+        height: 50px;
+        position: relative;
+    }
+    .card-img{
+        width: 100%;
+        height: 50%;
+        background-size: contain;
+    }
+    .card-precio{
+        position: absolute;
+        bottom: 10px;
+        font-size: 5px;
+    }
+    .card button{
+        height: 10px;
+        font-size: 3px;
+    }
+    .form-main{
+        margin-top: 0px;
+    }
+}
+
+@media screen and (max-width: 390px){
+        .form-main{
+        margin-top: 250px;
+    }
+}
+@media screen and (max-width: 700px){
+
+.similares-item a {
+  padding: 5px;
+  font-size: 10px;
+}
+
+}
