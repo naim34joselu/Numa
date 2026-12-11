@@ -541,9 +541,11 @@ footer {
 
 
 
-
-
-
+.terminos{
+  color: var(--titulos-cafe);
+  text-decoration: none;
+  text-transform: uppercase;
+}
 
 
 @media screen and (min-width: 800px) {
