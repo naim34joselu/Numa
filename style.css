@@ -545,6 +545,7 @@ footer {
   color: var(--titulos-cafe);
   text-decoration: none;
   text-transform: uppercase;
+  margin-left: 10px;
 }
 
 
