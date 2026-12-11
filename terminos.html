@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Términos y Condiciones | NUMA Mueblería</title>
+  <style>
+    /* Paleta de colores */
+    :root {
+      --fondos--naranja: #a6533c;
+      --navegacion: #3b2923;
+      --titulos--dorados: #fff5e8;
+      --titulos-cafe: #3b2923;
+      --subtilos-cafe: #a6533c;
+      --similares-link: #e8d3b9;
+      --canela: #c88755;
+      --cafe-tostado: #704c3e;
+      --beige-rosado: #f2e5d8;
+      --miel: #d9a66f;
+      --chocolate: #57372d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--beige-rosado);
+      color: var(--chocolate);
+      line-height: 1.75;
+    }
+
+    /* Encabezado */
+    .header-legal {
+      background: linear-gradient(135deg, var(--navegacion) 0%, var(--chocolate) 100%);
+      color: var(--titulos--dorados);
+      padding: 4rem 1.5rem 5rem 1.5rem;
+      text-align: center;
+      border-bottom: 6px solid var(--fondos--naranja);
+    }
+
+    .contenedor-header {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .marca-badge {
+      display: inline-block;
+      background-color: rgba(200, 135, 85, 0.2);
+      color: var(--miel);
+      border: 1px solid var(--canela);
+      padding: 0.35rem 1.2rem;
+      border-radius: 50px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .header-legal h1 {
+      font-size: clamp(1.9rem, 4vw, 2.8rem);
+      color: var(--titulos--dorados);
+      margin-bottom: 0.5rem;
+    }
+
+    .fecha-actualizacion {
+      color: var(--similares-link);
+      font-size: 0.95rem;
+    }
+
+    /* Contenedor principal */
+    .contenedor-principal {
+      max-width: 920px;
+      margin: -2.5rem auto 4rem auto;
+      padding: 0 1.25rem;
+    }
+
+    .tarjeta-legal {
+      background-color: var(--titulos--dorados);
+      padding: clamp(1.75rem, 4vw, 3.5rem);
+      border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(59, 41, 35, 0.15);
+      border: 1px solid var(--similares-link);
+    }
+
+    .introduccion {
+      font-size: 1.08rem;
+      color: var(--cafe-tostado);
+      padding-bottom: 1.75rem;
+      margin-bottom: 2rem;
+      border-bottom: 2px solid var(--similares-link);
+    }
+
+    .introduccion strong {
+      color: var(--titulos-cafe);
+    }
+
+    /* Índice rápido */
+    .indice-rapido {
+      background-color: var(--beige-rosado);
+      border: 1px solid var(--miel);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .indice-rapido h3 {
+      color: var(--titulos-cafe);
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 0.75rem;
+    }
+
+    .indice-lista {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.5rem 1.5rem;
+      list-style: none;
+    }
+
+    .indice-lista a {
+      color: var(--subtilos-cafe);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s ease, padding-left 0.2s ease;
+    }
+
+    .indice-lista a:hover {
+      color: var(--navegacion);
+      padding-left: 4px;
+    }
+
+    /* Secciones legales */
+    .seccion-legal {
+      margin-bottom: 2.25rem;
+      scroll-margin-top: 1.5rem;
+    }
+
+    .seccion-legal h2 {
+      color: var(--subtilos-cafe);
+      font-size: 1.35rem;
+      margin-bottom: 0.85rem;
+      padding-left: 0.9rem;
+      border-left: 4px solid var(--canela);
+    }
+
+    .seccion-legal p {
+      margin-bottom: 0.85rem;
+    }
+
+    .seccion-legal ul {
+      margin-left: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .seccion-legal li {
+      margin-bottom: 0.7rem;
+    }
+
+    .seccion-legal li::marker {
+      color: var(--fondos--naranja);
+    }
+
+    .seccion-legal li strong {
+      color: var(--titulos-cafe);
+    }
+
+    /* Nota destacada */
+    .nota-madera {
+      background-color: var(--beige-rosado);
+      border-left: 4px solid var(--miel);
+      padding: 1rem 1.25rem;
+      border-radius: 0 8px 8px 0;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      color: var(--cafe-tostado);
+    }
+
+    /* Caja de contacto */
+    .caja-contacto {
+      background-color: var(--navegacion);
+      color: var(--titulos--dorados);
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-top: 1rem;
+      border-left: 5px solid var(--fondos--naranja);
+    }
+
+    .caja-contacto p {
+      margin-bottom: 0.5rem;
+    }
+
+    .caja-contacto p:last-child {
+      margin-bottom: 0;
+    }
+
+    .caja-contacto strong {
+      color: var(--miel);
+    }
+
+    .caja-contacto a {
+      color: var(--similares-link);
+      text-decoration: underline;
+      transition: color 0.2s ease;
+    }
+
+    .caja-contacto a:hover {
+      color: var(--canela);
+    }
+
+    /* Pie y botón */
+    .acciones-footer {
+      margin-top: 3rem;
+      padding-top: 1.75rem;
+      border-top: 2px solid var(--similares-link);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn-volver {
+      display: inline-block;
+      background-color: var(--fondos--naranja);
+      color: var(--titulos--dorados);
+      text-decoration: none;
+      padding: 0.85rem 1.8rem;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background-color 0.25s ease, transform 0.2s ease;
+    }
+
+    .btn-volver:hover {
+      background-color: var(--navegacion);
+      color: var(--similares-link);
+      transform: translateY(-2px);
+    }
+
+    .btn-arriba {
+      color: var(--cafe-tostado);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .btn-arriba:hover {
+      color: var(--fondos--naranja);
+    }
+  </style>
+</head>
+<body id="inicio">
+
+  <header class="header-legal">
+    <div class="contenedor-header">
+      <span class="marca-badge">NUMA • Tu espacio habla de ti</span>
+      <h1>Términos y Condiciones de Uso</h1>
+    </div>
+  </header>
+
+  <main class="contenedor-principal">
+    <article class="tarjeta-legal">
+      
+      <p class="introduccion">
+        Bienvenido a <strong>NUMA</strong>. Al navegar en nuestro catálogo digital, solicitar una cotización o adquirir cualquiera de nuestros muebles (sillas, sillones, armarios, estantes, vitrinas, puertas y piezas sobre diseño), aceptas cumplir y quedar sujeto a los siguientes Términos y Condiciones.
+      </p>
+
+      <!-- Índice navegable -->
+      <nav class="indice-rapido" aria-label="Índice de secciones">
+        <h3>Contenido</h3>
+        <ul class="indice-lista">
+          <li><a href="#sec-1">1. Uso del Sitio</a></li>
+          <li><a href="#sec-2">2. Materiales y Medidas</a></li>
+          <li><a href="#sec-3">3. Precios y Pedidos Especiales</a></li>
+          <li><a href="#sec-4">4. Envíos y Recolección</a></li>
+          <li><a href="#sec-5">5. Armado e Instalación</a></li>
+          <li><a href="#sec-6">6. Garantías y Devoluciones</a></li>
+          <li><a href="#sec-7">7. Propiedad Intelectual</a></li>
+          <li><a href="#sec-8">8. Contacto NUMA</a></li>
+        </ul>
+      </nav>
+
+      <section id="sec-1" class="seccion-legal">
+        <h2>1. Información General y Uso del Sitio</h2>
+        <p>
+          Este sitio web es operado por <strong>Mueblería NUMA</strong>, con sede en <strong>Ensenada, Baja California, México</strong>. El acceso a esta plataforma está destinado exclusivamente a la consulta y adquisición lícita de mobiliario. Queda prohibido alterar el código fuente o intentar acceder sin autorización a nuestras bases de datos.
+        </p>
+      </section>
+
+      <section id="sec-2" class="seccion-legal">
+        <h2>2. Materiales, Acabados y Medidas</h2>
+        <ul>
+          <li><strong>Vetas y tonos naturales:</strong> En <strong>NUMA</strong> trabajamos con maderas naturales, chapas y textiles seleccionados, por lo que cada pieza es única. Pueden existir ligeras variaciones en el tono, veta o textura respecto a las imágenes de referencia del catálogo.</li>
+          <li><strong>Dimensiones:</strong> Las medidas especificadas en cada ficha técnica (alto, ancho y profundidad) contemplan una tolerancia artesanal de ±1.5 cm.</li>
+        </ul>
+        <div class="nota-madera">
+          <strong>Cuidado de tus muebles NUMA:</strong> Evita exponer las piezas de madera o tapicería a la luz solar directa de forma prolongada o a fuentes de humedad excesiva para preservar su acabado original.
+        </div>
+      </section>
+
+      <section id="sec-3" class="seccion-legal">
+        <h2>3. Precios, Pedidos Especiales y Disponibilidad</h2>
+        <ul>
+          <li><strong>Precios:</strong> Todos los precios están expresados en <strong>Pesos Mexicanos (MXN)</strong> e incluyen IVA. NUMA se reserva el derecho de actualizar precios y promociones sin previo aviso.</li>
+          <li><strong>Muebles sobre diseño:</strong> Para pedidos fabricados bajo medidas, tapices o barnices personalizados, se requiere un anticipo del <strong>50%</strong> para iniciar producción y liquidar el <strong>50%</strong> restante antes de programar la entrega.</li>
+          <li><strong>Disponibilidad:</strong> Los muebles de línea están sujetos a existencia en almacén. Si un artículo se agota tras confirmar tu compra, te notificaremos el tiempo estimado de fabricación o procederemos con el reembolso íntegro.</li>
+        </ul>
+      </section>
+
+      <section id="sec-4" class="seccion-legal">
+        <h2>4. Envíos a Domicilio y Recolección en Tienda</h2>
+        <ul>
